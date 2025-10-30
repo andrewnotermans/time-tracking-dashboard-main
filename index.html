@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Frontend Mentor | Time tracking dashboard</title>
+</head>
+<body>
+  <main class="dashboard">
+    <!-- User Profile Card -->
+    <section class="user-card">
+      <div class="user-info">
+        <img src="./images/image-jeremy.png" alt="Jeremy Robson" class="user-avatar">
+        <div class="user-details">
+          <p class="report-label">Report for</p>
+          <h1 class="user-name">Jeremy Robson</h1>
+        </div>
+      </div>
+      
+      <nav class="timeframe-nav">
+        <button class="timeframe-btn" data-timeframe="daily">Daily</button>
+        <button class="timeframe-btn active" data-timeframe="weekly">Weekly</button>
+        <button class="timeframe-btn" data-timeframe="monthly">Monthly</button>
+      </nav>
+    </section>
+
+    <!-- Activity Cards Container -->
+    <div class="activities-grid" id="activitiesGrid">
+      <!-- Activity cards will be dynamically generated here -->
+    </div>
+  </main>
+
+  <!-- <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Andrew Notermans</a>.
+  </footer> -->
+
+  <script src="script.js"></script>
+</body>
+</html>
